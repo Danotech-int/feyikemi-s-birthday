@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<!-- HTML5 document type declaration -->
+<html lang="en">
+<!-- Root HTML element with English language -->
+<head>
+    <!-- Document metadata section -->
+    <meta charset="UTF-8">
+    <!-- Character encoding set to UTF-8 for universal character support -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Responsive viewport settings for mobile devices -->
+    <title>Happy Birthday! 🎉</title>
+    <!-- Browser tab title -->
+    <link rel="stylesheet" href="styles.css">
+ 
+    <!-- Link to external CSS stylesheet -->
+</head>
+<body>
+    <!-- Main body content starts here -->
+    
+    <!-- HERO SECTION - Main birthday greeting -->
+    <section id="hero" class="hero-section">
+        <!-- Hero section with full screen height and gradient background -->
+        
+        <!-- Animated background decorations -->
+        <div class="background-decorations">
+            <!-- Container for floating animated icons -->
+            
+            <div class="icon-sparkles">
+                <!-- Sparkles icon in top left -->
+                ✨
+            </div>
+            
+            <div class="icon-party">
+                <!-- Party popper icon in top right -->
+                🎊
+            </div>
+            
+            <div class="icon-cake">
+                <!-- Cake icon in bottom left -->
+                🎂
+            </div>
+        </div>
+        
+        <!-- Main hero content container -->
+        <div class="hero-content">
+            <!-- Container for centered text and button -->
+            
+            <h1 class="hero-title">
+                <!-- Main birthday heading with gradient text -->
+                Happy Birthday! 🎉
+            </h1>
+            
+            <p class="hero-subtitle">
+                <!-- Subtitle text below main heading -->
+                Wishing you a day filled with love, laughter, and joy!
+            </p>
+            
+            <button id="celebrate-btn" class="celebrate-button">
+                <!-- Button to trigger confetti celebration -->
+                🎊 Celebrate! 🎊
+            </button>
+            
+            <div class="emoji-row">
+                <!-- Row of emoji decorations -->
+                🎂 🎈 🎁 🎉
+            </div>
+        </div>
+    </section>
+    
+    <!-- COUNTDOWN SECTION - Timer to midnight -->
+    <section id="countdown" class="countdown-section">
+        <!-- Section with purple/pink gradient background -->
+        
+        <div class="countdown-container">
+            <!-- Container for countdown content with max width -->
+            
+            <h2 class="countdown-title">
+                <!-- Countdown section heading -->
+                Countdown to the Big Day 🎂
+            </h2>
+            
+            <p class="countdown-subtitle">
+                <!-- Countdown description text -->
+                The celebration starts at midnight!
+            </p>
+            
+            <div class="countdown-blocks">
+                <!-- Container for countdown time blocks -->
+                
+                <div class="time-block">
+                    <!-- Days countdown block -->
+                    <div class="time-value" id="days">00</div>
+                    <!-- Number display for days -->
+                    <div class="time-label">Days</div>
+                    <!-- Label text "Days" -->
+                </div>
+                
+                <div class="time-block">
+                    <!-- Hours countdown block -->
+                    <div class="time-value" id="hours">00</div>
+                    <!-- Number display for hours -->
+                    <div class="time-label">Hours</div>
+                    <!-- Label text "Hours" -->
+                </div>
+                
+                <div class="time-block">
+                    <!-- Minutes countdown block -->
+                    <div class="time-value" id="minutes">00</div>
+                    <!-- Number display for minutes -->
+                    <div class="time-label">Minutes</div>
+                    <!-- Label text "Minutes" -->
+                </div>
+                
+                <div class="time-block">
+                    <!-- Seconds countdown block -->
+                    <div class="time-value" id="seconds">00</div>
+                    <!-- Number display for seconds -->
+                    <div class="time-label">Seconds</div>
+                    <!-- Label text "Seconds" -->
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- GALLERY SECTION - Photo display -->
+    <section id="gallery" class="gallery-section">
+        <!-- Section with white background for photos -->
+        
+        <div class="gallery-container">
+            <!-- Container for gallery content with max width -->
+            
+            <h2 class="gallery-title">
+                <!-- Gallery section heading -->
+                Birthday Memories 📸
+            </h2>
+            
+            <p class="gallery-subtitle">
+                <!-- Gallery description text -->
+                Capturing the special moments
+            </p>
+            
+            <div class="gallery-grid">
+                <!-- Grid container for photos -->
+                
+                <!-- First flip card container -->
+                <div class="flip-card-wrapper">
+                    <!-- Wrapper for individual flip card and instruction text -->
+                    
+                    <div class="gallery-item flip-card" data-card="1">
+                        <!-- First photo item with flip card functionality -->
+                        
+                        <div class="flip-card-inner">
+                            <!-- Inner container that rotates on flip -->
+                            
+                            <div class="flip-card-front">
+                                <!-- Front face of the card (visible by default) -->
+                                <img src="WhatsApp Image 2026-01-27 at 5.11.18 PM.jpeg" alt="Birthday balloons">
+                                <!-- Image element for balloons photo -->
+                            </div>
+                            
+                            <div class="flip-card-back">
+                                <!-- Back face of the card (revealed on flip) -->
+                                <div class="flip-card-message">
+                                    <!-- Container for hidden message content -->
+                                    <h3>🎈 Special Memory 🎈</h3>
+                                    <!-- Message heading -->
+                                    <p>Every balloon represents a dream coming true. <br> 1 year added means God's intentional plan for you! I'm rooting for you my lovee💕🎈</p>
+                                    <!-- Hidden message text -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <h3 class="click-instruction">Click on ME</h3>
+                    <!-- Instruction text below the card -->
+                </div>
+                
+                <!-- Second flip card container -->
+                <div class="flip-card-wrapper">
+                    <!-- Wrapper for individual flip card and instruction text -->
+                    
+                    <div class="gallery-item flip-card" data-card="2">
+                        <!-- Second photo item with flip card functionality -->
+                        
+                        <div class="flip-card-inner">
+                            <!-- Inner container that rotates on flip -->
+                            
+                            <div class="flip-card-front">
+                                <!-- Front face of the card (visible by default) -->
+                                <img src="WhatsApp Image 2026-01-27 at 5.11.12 PM.jpeg" alt="Birthday cake">
+                                <!-- Image element for cake photo -->
+                            </div>
+                            
+                            <div class="flip-card-back">
+                                <!-- Back face of the card (revealed on flip) -->
+                                <div class="flip-card-message">
+                                    <!-- Container for hidden message content -->
+                                    <h3>🎂 Sweet Wishes 🎂</h3>
+                                    <!-- Message heading -->
+                                    <p>Make a wish and blow out the candles! Here's to another year sweeter than the last!💋🎁</p>
+                                    <!-- Hidden message text -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <h3 class="click-instruction">Click on ME</h3>
+                    <!-- Instruction text below the card -->
+                </div>
+                
+                <!-- Third flip card container -->
+                <div class="flip-card-wrapper">
+                    <!-- Wrapper for individual flip card and instruction text -->
+                    
+                    <div class="gallery-item flip-card" data-card="3">
+                        <!-- Third photo item with flip card functionality -->
+                        
+                        <div class="flip-card-inner">
+                            <!-- Inner container that rotates on flip -->
+                            
+                            <div class="flip-card-front">
+                                <!-- Front face of the card (visible by default) -->
+                                <img src="WhatsApp Image 2026-01-27 at 5.11.13 PM (1).jpeg" alt="Birthday party">
+                                <!-- Image element for party photo -->
+                            </div>
+                            
+                            <div class="flip-card-back">
+                                <!-- Back face of the card (revealed on flip) -->
+                                <div class="flip-card-message">
+                                    <!-- Container for hidden message content -->
+                                    <h3>🎉 Party Time 🎉</h3>
+                                    <!-- Message heading -->
+                                    <p>Life is a party and you're the star! Dance, laugh, and make unforgettable memories today!</p>
+                                    <!-- Hidden message text -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <h3 class="click-instruction">Click on ME</h3>
+                    <!-- Instruction text below the card -->
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- WISHES SECTION - Birthday wishes cards -->
+    <section id="wishes" class="wishes-section">
+        <!-- Section with blue/purple gradient background -->
+        
+        <div class="wishes-container">
+            <!-- Container for wishes content with max width -->
+            
+            <h2 class="wishes-title">
+                <!-- Wishes section heading -->
+                Birthday Wishes ✨
+            </h2>
+            
+            <p class="wishes-subtitle">
+                <!-- Wishes description text -->
+                Sending you the best wishes on your special day
+            </p>
+            
+            <div class="wishes-grid">
+                <!-- Grid container for wish cards -->
+                
+                <div class="wish-card">
+                    <!-- First wish card -->
+                    <div class="wish-icon wish-icon-pink">
+                        <!-- Icon container with pink background -->
+                        ❤️
+                        <!-- Heart emoji icon -->
+                    </div>
+                    <p class="wish-text">
+                        <!-- Wish message text -->
+                        May your day be filled with endless love and happiness!
+                    </p>
+                </div>
+                
+                <div class="wish-card">
+                    <!-- Second wish card -->
+                    <div class="wish-icon wish-icon-yellow">
+                        <!-- Icon container with yellow background -->
+                        ⭐
+                        <!-- Star emoji icon -->
+                    </div>
+                    <p class="wish-text">
+                        <!-- Wish message text -->
+                        Wishing you success and achievement in all you do!
+                    </p>
+                </div>
+                
+                <div class="wish-card">
+                    <!-- Third wish card -->
+                    <div class="wish-icon wish-icon-purple">
+                        <!-- Icon container with purple background -->
+                        😊
+                        <!-- Smile emoji icon -->
+                    </div>
+                    <p class="wish-text">
+                        <!-- Wish message text -->
+                        Hope your birthday brings you tons of smiles and laughter!
+                    </p>
+                </div>
+                
+                <div class="wish-card">
+                    <!-- Fourth wish card -->
+                    <div class="wish-icon wish-icon-blue">
+                        <!-- Icon container with blue background -->
+                        🎁
+                        <!-- Gift emoji icon -->
+                    </div>
+                    <p class="wish-text">
+                        <!-- Wish message text -->
+                        May all your dreams and wishes come true this year!
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- FOOTER SECTION - Bottom of page -->
+    <footer class="footer-section">
+        <!-- Footer with gradient background -->
+        
+        <div class="footer-container">
+            <!-- Container for footer content -->
+            
+            <div class="footer-cake">
+                <!-- Large cake emoji -->
+                🎂
+            </div>
+            
+            <h3 class="footer-title">
+                <!-- Footer heading -->
+                Have an Amazing Birthday!
+            </h3>
+            
+            <p class="footer-subtitle">
+                <!-- Footer subtitle text -->
+                Here's to another year of wonderful memories
+            </p>
+            
+            <div class="footer-love">
+                <!-- Made with love message -->
+                <span>Made with</span>
+                <span class="heart">❤️</span>
+                <!-- Heart emoji -->
+                <span>for your special day</span>
+            </div>
+            
+            <div class="footer-copyright">
+                <!-- Copyright text -->
+                © 2026 • Celebrating You
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Canvas element for confetti animation -->
+    <canvas id="confetti-canvas"></canvas>
+    <!-- Hidden canvas that confetti will be drawn on -->
+    
+    <!-- Link to external JavaScript file -->
+    <script src="script.js"></script>
+    <!-- JavaScript file must load after HTML elements -->
+</body>
+</html>
