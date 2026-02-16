@@ -227,7 +227,7 @@ function animateConfetti() {
 // -----------------------------
 // BIRTHDAY COUNTDOWN
 // -----------------------------
-const countdownTarget = new Date("2026-02-17T01:00:00+00:00");
+const countdownTarget = new Date("2026-02-17T00:01:00+00:00");
 
 function updateCountdown() {
   const now = new Date();
@@ -248,3 +248,4 @@ function updateCountdown() {
 
 updateCountdown();
 setInterval(updateCountdown, 1000);
+
